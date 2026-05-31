@@ -134,3 +134,10 @@ Jupyter · pytest
 
 NYC Taxi & Limousine Commission (TLC) Trip Record Data — published by the City of
 New York for public use. This project is for educational/portfolio purposes.
+
+---
+
+## Author
+
+**Ignacio Tapia** — Senior Data Analyst with experience in marketplace analytics, demand forecasting, and operations (Uber, PedidosYa, Front).  
+[LinkedIn](https://www.linkedin.com/in/ignacio-tapia/) · [GitHub](https://github.com/ignaciotapia97) · [Kaggle](https://www.kaggle.com/ignaciotapialoayza)

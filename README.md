@@ -43,6 +43,11 @@ heuristic.
 
 ## Approach
 
+> 📓 All three notebooks are executed with their plots and outputs saved. If GitHub's
+> preview is slow or fails to render, open them via
+> [**nbviewer**](https://nbviewer.org/github/ignaciotapia97/urban-mobility-forecast/tree/main/notebooks/) ·
+> [**Colab**](https://colab.research.google.com/github/ignaciotapia97/urban-mobility-forecast) — both render straight from this repo.
+
 1. **EDA** (`notebooks/01_eda.ipynb`) — volume over time, hour-of-day and
    day-of-week seasonality, the weekday/weekend interaction, geographic
    concentration, and the (right-skewed, zero-floored) demand distribution.

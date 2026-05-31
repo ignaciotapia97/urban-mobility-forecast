@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (downloaded at runtime — see src/data.py)
+data/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Test / cache
+.pytest_cache/
+.coverage

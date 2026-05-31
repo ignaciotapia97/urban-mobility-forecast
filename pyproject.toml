@@ -1,0 +1,11 @@
+# Project configuration. This is an analysis project (notebooks + reusable `src/`
+# modules), not a published package — pyproject is used here mainly to make the
+# test suite discover the `src` package and to pin tooling config in one place.
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
